@@ -1,0 +1,99 @@
+/* --- 画面全体の基本設定 --- */
+body {
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    color: #333333;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9; /* 薄いグレーの背景 */
+}
+
+/* 画面の横幅を整える共通の箱 */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- ヘッダーのデザイン --- */
+header {
+    background-color: #0056b3; /* IT企業らしい信頼感のある青 */
+    color: #ffffff;
+    padding: 40px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.subtitle {
+    margin: 10px 0 0 0;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* --- メインコンテンツ（見出しやカード）のデザイン --- */
+main {
+    margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+/* 各セクションを白いカードのように見せる */
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px; /* 角を少し丸くする */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05); /* 軽い影をつける */
+}
+
+h2 {
+    color: #0056b3;
+    border-left: 5px solid #0056b3; /* 見出しの左側に青い縦線を引く */
+    padding-left: 15px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* 実績ごとの区切り線 */
+.work-item {
+    border-bottom: 1px solid #eef2f7;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.work-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+h3 {
+    color: #e67e22; /* 実績のタイトルを目立たせるオレンジ */
+    margin-top: 0;
+    font-size: 18px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* 強調文字の色 */
+strong {
+    color: #d35400;
+}
+
+/* --- フッターのデザイン --- */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    color: #777777;
+    font-size: 14px;
+}
